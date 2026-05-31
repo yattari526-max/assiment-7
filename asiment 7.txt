@@ -1,0 +1,49 @@
+<center><h2>M.ZamzamRazaYaseen</h2></center>
+<center>contact number email</center>
+
+<b>work experience</b>
+<hr></hr>
+<b><ul>company name</ul></b>
+<p>data</p>
+<li>achievment</li>
+<li>achievment</li>
+<li>achievment</li>
+<li>achievment</li>
+<li>achievment</li>
+
+<b><ul>campany name</ul></b>
+<p>data</p>
+<li>achievment</li>
+<li>achievment</li>
+<li>achievment</li>
+<li>achievment</li>
+<li>achievment</li>
+
+<b><ul>campany name</ul></b>
+<p>data</p>
+<li>achievment</li>
+<li>achievment</li>
+<li>achievment</li>
+
+<b><ul>campany name</ul></b>
+<p>data</p>
+<li>achievment</li>
+<li>achievment</li>
+<li>achievment</li>
+ 
+
+<h3>education</h3>
+<hr></hr>
+<b><ul>university/college</ul></b>[tecno kids]
+<p>data</p>
+<li>gpa</li>
+<li>notable</li>
+<li>notable corsework(only if in sufficient work experience or highly relevant)
+
+<h3>skills</h3>
+<hr></hr>
+<b>languages:</b>1.)spanish 2.)urdu 3.)
+<b>technical skills:</b>1.)skill 2.)skill 3.)skill
+<b>certification:</b> 1.)title by issueing provide 2.)title by issueing title
+   
+
